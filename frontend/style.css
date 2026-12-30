@@ -1,0 +1,75 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+}
+
+.hero {
+    background: #202020;
+    color: white;
+    padding: 120px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.hero p {
+    font-size: 20px;
+    margin: 20px 0;
+}
+
+.navbar-brand {
+    color: orange !important;
+}
+
+/* Dashboard pages */
+
+.container h2 {
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.btn-warning {
+    font-weight: bold;
+}
+
+table {
+    background: white;
+}
+
+.navbar-nav {
+    flex-wrap: wrap;
+}
+
+.nav-link:hover {
+    color: orange !important;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 80px 15px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .navbar .container {
+        flex-wrap: wrap;
+    }
+
+    .navbar-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+}
