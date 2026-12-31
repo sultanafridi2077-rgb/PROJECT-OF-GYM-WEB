@@ -1,12 +1,16 @@
 
 const express = require('express');
 const cors = require('cors');
-require('dotenv').config();
+const path = require('path');
+
+require('dotenv').config({
+    path: path.join(__dirname, '.env')
+});
 
 const errorHandler = require('./middleware/errorHandler');
 
 const membersRoutes = require('./routes/members');
-const plansRoutes = require('./routes/plans');
+const plansRoutes = require('./routes/plans,js');
 const membershipRoutes = require('./routes/membership');
 const paymentsRoutes = require('./routes/payments');
 
